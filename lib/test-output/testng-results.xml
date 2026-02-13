@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-03-21T20:56:09 IST" name="Default suite" finished-at="2025-03-21T20:56:14 IST" duration-ms="5187">
+    <groups>
+    </groups>
+    <test started-at="2025-03-21T20:56:09 IST" name="Default test" finished-at="2025-03-21T20:56:14 IST" duration-ms="5187">
+      <class name="testScripts.TestAPI3">
+        <test-method signature="getUsers()[pri:1, instance:testScripts.TestAPI3@6069db50]" started-at="2025-03-21T20:56:09 IST" name="getUsers" finished-at="2025-03-21T20:56:14 IST" duration-ms="4819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUsers -->
+        <test-method signature="getSingleUser()[pri:2, instance:testScripts.TestAPI3@6069db50]" started-at="2025-03-21T20:56:14 IST" name="getSingleUser" finished-at="2025-03-21T20:56:14 IST" duration-ms="196" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSingleUser -->
+      </class> <!-- testScripts.TestAPI3 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
